@@ -1,0 +1,20 @@
+## Interface: 16001,11507,11200
+## Title: Will of the People
+## Notes: ToS-safe manual report assistant and watchlist sharing.
+## Author: Local
+## Version: 0.1.0
+## IconTexture: Interface\Icons\Spell_Shadow_RaiseDead
+## X-Icon: Interface\Icons\Spell_Shadow_RaiseDead
+## Icon: Interface\Icons\Spell_Shadow_RaiseDead
+## SavedVariables: WillOfThePeopleDB
+
+Pure.lua
+Core.lua
+DB.lua
+Templates.lua
+Comm.lua
+Report.lua
+Minimap.lua
+UI.lua
+UI_Layout.lua
+UI_Data.lua
