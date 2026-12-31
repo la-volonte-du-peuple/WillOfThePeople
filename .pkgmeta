@@ -1,0 +1,10 @@
+package-as: WillOfThePeople
+
+ignore:
+  - README.md
+  - TESTING.md
+  - tests
+  - tools
+  - mockups
+
+license-output: LICENSE
